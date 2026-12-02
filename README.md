@@ -1,6 +1,6 @@
 # SubZero Vault
 
-A self-hosted replacement for paid read-it-later, bookmark and highlight apps like Readwise Reader and Raindrop.io Pro, plus a calculator that adds up what those subscriptions (and others, Rocket Money included) cost you each year. Run it with `docker compose up -d`, or try the whole thing in your browser at [aariv.me/subzero-vault](https://aariv.me/subzero-vault/).
+A self-hosted replacement for paid read-it-later, bookmark and highlight apps like Readwise Reader and Raindrop.io Pro, plus a calculator that adds up what those subscriptions (and others, Rocket Money included) cost you each year. Run it with `docker compose up -d`, or try the whole thing in your browser at [aariv.xyz/subzero-vault](https://aariv.xyz/subzero-vault/).
 
 ![SubZero Vault hero showing the yearly rent ledger](img/hero.png)
 
