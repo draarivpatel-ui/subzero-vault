@@ -43,7 +43,7 @@ test('page carries a complete Open Graph and Twitter card set', () => {
   ['twitter:card', 'twitter:title', 'twitter:description', 'twitter:image'].forEach((n) => {
     assert.ok(new RegExp('<meta name="' + n + '" content="[^"]+">').test(HTML), n);
   });
-  assert.ok(/<link rel="canonical" href="https:\/\/aariv\.me\/subzero-vault\/">/.test(HTML));
+  assert.ok(/<link rel="canonical" href="https:\/\/aariv\.xyz\/subzero-vault\/">/.test(HTML));
 });
 
 test('page has an inline SVG favicon, a noscript fallback and a skip link', () => {
